@@ -1,19 +1,64 @@
-# Ananya Kanchan — Elite Data Analyst Portfolio (ApexPlanet Task 5)
+# ApexPlanet Data Analytics Internship Portfolio — Ananya Kanchan
 
-**Theme:** *FROM RAW DATA TO REAL DECISIONS.*
+> **“FROM RAW DATA TO REAL DECISIONS.”**
 
-Interactive Data Intelligence Portfolio built with **React, TypeScript, Vite, Tailwind CSS, Framer Motion, Three.js / React Three Fiber, Recharts, and Lucide React**.
+An interactive, 3D-enhanced Data Intelligence & Portfolio web application showcasing my complete **Data Analytics Internship** journey at **ApexPlanet Software Pvt. Ltd.**—connecting data cleaning, SQL exploratory analysis, interactive Looker Studio dashboarding, RFM segmentation, and statistical storytelling into one unified platform.
+
+**Live Portfolio (GitHub Pages):** `https://ananyakanchan01-design.github.io/Task-5-ApexPlanet/`
 
 ---
 
-## Features & Architecture
+## Internship Tasks Covered
 
-- **Cinematic 3D Hero (`HeroSection` + `HeroScene3D`):** Monumental editorial layout with Three.js orbital data rings & neural particles, mouse-driven parallax, and replaceable portrait container (`public/assets/portrait/ananya-portrait.jpg`).
-- **About & 5-Pillar Capability Grid:** Education (`B.E. Information Technology, TCET 2024–2028, CGPA 9.72`), ApexPlanet internship overview, and core analytical disciplines.
-- **4-Stage Analytics Journey & Case Study Pages (`/projects/task-1` to `/projects/task-4`):** Full technical deep-dives with expandable Python/SQL code blocks, verified outputs, and zoomable matplotlib/Seaborn visualizations extracted from all 4 internship repositories.
-- **The Data Intelligence Lab:** Interactive workflow stream (`RAW DATA → CLEANING → EXPLORATION → ANALYSIS → DASHBOARD → DECISIONS`), interactive business question charts, RFM segment explorer, and clearly labeled conceptual cleaning sandbox.
-- **Live Looker Studio Dashboard Hub:** Interactive Looker Studio embed (`eab0ebe3-7920-4fed-ad2c-56a3fe3f7f61`) alongside static `Executive_Overview` and `Customer_Insights` PDF/PNG previews.
-- **Executive Performance & 12-Slide Presentation Viewer:** Animated KPI cards (`₹13,93,99,439.65`, `992` Orders, `947` Customers, `₹1,40,523.63` AOV), Welch’s t-test statistical validation (`p = 0.495011`), interactive 12-slide deck viewer, and downloadable `.pptx`.
+| Task | Stage | Repository | Core Focus & Key Finding |
+| :--- | :--- | :--- | :--- |
+| **Task 1** | Data Foundation | [task-1-apex-planet](https://github.com/ananyakanchan01-design/task-1-apex-planet) | Data profiling (`1,000 × 12` → `1,000 × 16`), 33 missing cells resolved, 0 duplicates/formula errors, 19 IQR outliers flagged (`> ₹4,38,707.26`) |
+| **Task 2** | Exploratory Discovery | [Task-2-ApexPlanet-EDA-Business-Intelligence](https://github.com/ananyakanchan01-design/Task-2-ApexPlanet-EDA-Business-Intelligence) | Univariate/multivariate EDA, SQLite star-schema (`7` SQL queries), correlations (`Unit_Price` `r = 0.68`, `Quantity` `r = 0.65`, `Age` `r = 0.00`) |
+| **Task 3** | Business Intelligence | [ApexPlanet-Task3-Deep-Dive-Analysis](https://github.com/ananyakanchan01-design/ApexPlanet-Task3-Deep-Dive-Analysis) | RFM segmentation across `947` customers (`5.49%` repeat rate; `222` High-Value accounts = `50.32%` revenue) + [Live Looker Studio Dashboard](https://datastudio.google.com/reporting/eab0ebe3-7920-4fed-ad2c-56a3fe3f7f61) |
+| **Task 4** | Data Storytelling | [Task-4-Apex-Planet](https://github.com/ananyakanchan01-design/Task-4-Apex-Planet) | *"The Business Health Check"* 12-slide executive deck, AOV audit (`₹1,40,523.63` per 992 unique orders), Welch’s t-test (`t = 0.6826`, `p = 0.495011`) |
+
+---
+
+## Key Verified Business Metrics
+
+- **Total Revenue:** `₹13,93,99,439.65` (`₹13.94 Cr`)
+- **Total Orders:** `992` unique `Order_ID`s across `1,000` transaction records
+- **Unique Customers:** `947` (`52` repeat buyers • `5.49%` repeat rate)
+- **Average Order Value:** `₹1,40,523.63` (audited against `992` orders; `₹1,39,399.44` per `1,000` records)
+- **Top Category & Product:** `Electronics` (`₹5.08 Cr`, `36.43%`) • `Laptop` (`₹2.54 Cr`) & `Mobile` (`₹2.53 Cr`)
+- **Top City:** `Patna` (`₹1.93 Cr` across `135` records)
+
+---
+
+## Interactive Features & Tech Stack
+
+- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS
+- **3D & Motion:** Three.js / React Three Fiber (neural-node & orbital data backdrop), Framer Motion (scroll reveals, parallax portrait portal, animated KPI counters, `prefers-reduced-motion` support)
+- **Data Visualization:** Recharts (interactive Business Question & RFM explorers, monthly revenue trajectory) + high-resolution chart exports from Python notebooks
+- **Interactive Modules:**
+  - **The Data Intelligence Lab:** 6-stage analytical pipeline, interactive Recharts query console, RFM explorer, and clearly labeled conceptual cleaning sandbox
+  - **Live Looker Studio Hub:** Embedded interactive Looker Studio report (`Executive Overview` & `Customer Insights` static PDF/PNG fallbacks included)
+  - **12-Slide Presentation Viewer:** Flip through all 12 slides of *"The Business Health Check"* with speaker notes and direct `.pptx` download
+  - **Dedicated Task Deep-Dive Pages (`/#/tasks/task-1` – `task-4`):** Full methodology, expandable Python/SQL code blocks, verified outputs, and zoomable chart gallery
+
+---
+
+## Project Structure
+
+```text
+Task-5-ApexPlanet/
+├── .github/workflows/deploy.yml   # GitHub Actions Pages deployment
+├── public/assets/                 # Verified portrait GIF, notebook PNGs, Looker Studio PDFs, Task 4 PPTX
+├── src/
+│   ├── components/                # HeroScene3D, HeroSection, AboutAndCapabilities, JourneyAndProjects,
+│   │                              # DataIntelligenceLab, DashboardAndPerformance, StorytellingAndFooter
+│   ├── data/portfolioData.ts      # Structured, verified metrics, SQL, slides & case studies
+│   ├── pages/                     # HomePage & ProjectDetailPage
+│   └── utils/assets.ts            # Base-aware asset paths & INR formatters
+├── index.html
+├── tailwind.config.js
+└── vite.config.ts                 # Configured with base: '/Task-5-ApexPlanet/'
+```
 
 ---
 
@@ -24,29 +69,37 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Vite (with `base: '/Task-5-ApexPlanet/'`, dev serves at `http://localhost:5173/Task-5-ApexPlanet/`).
+Open `http://localhost:5173/Task-5-ApexPlanet/` in your browser.
 
----
+To test the production build locally:
 
-## Production Build & GitHub Pages Deployment
-
-`vite.config.ts` is pre-configured with `base: '/Task-5-ApexPlanet/'` and `HashRouter` routing so all assets and `/#/projects/task-1`–`task-4` routes work cleanly on GitHub Pages.
-
-### Option 1: Automatic GitHub Actions Deployment (Recommended)
-1. Push this repository to `main` on GitHub (`https://github.com/ananyakanchan01-design/Task-5-ApexPlanet`).
-2. In your GitHub repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-3. The included `.github/workflows/deploy.yml` workflow will automatically build and publish `dist/` to `https://ananyakanchan01-design.github.io/Task-5-ApexPlanet/`.
-
-### Option 2: Manual `gh-pages` Branch Deployment
 ```bash
 npm run build
-npm run deploy
+npm run preview
 ```
-Then set **Settings → Pages → Branch** to `gh-pages` (`/ (root)`).
 
 ---
 
-## Optional Asset Replacement
+## Deployment to GitHub Pages
 
-- **Animated Hero Portrait:** Replace `public/assets/portrait/ananya-portrait.jpg` (or swap the `<img>` in `src/components/HeroSection.tsx` for a `<video>`/`<img>` GIF while preserving container aspect ratio).
-- **Task 1 Screenshots:** Drop `dataset_overview.png`, `missing_values.png`, and `cleaned_dataset.png` into `public/assets/task1/` and reference them in `src/data/portfolioData.ts` (`task-1` `charts`).
+1. Push to the `main` branch:
+   ```bash
+   git add .
+   git commit -m "Deploy ApexPlanet Data Analytics Internship Portfolio"
+   git push -u origin main
+   ```
+2. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+3. Alternatively, publish directly to the `gh-pages` branch using `npm run deploy`.
+
+---
+
+## Author & Contact
+
+**Ananya Harish Kanchan**
+Data Analyst | Business Intelligence | Data Science Enthusiast
+B.E. Information Technology, Thakur College of Engineering & Technology (2024–2028) • **CGPA: 9.72**
+Mumbai, Maharashtra, India
+
+- **Email:** [ananyakanchan01@gmail.com](mailto:ananyakanchan01@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ananya-kanchan](https://www.linkedin.com/in/ananya-kanchan/)
+- **GitHub:** [github.com/ananyakanchan01-design](https://github.com/ananyakanchan01-design)

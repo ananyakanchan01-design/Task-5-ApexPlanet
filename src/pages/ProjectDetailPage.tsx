@@ -34,7 +34,7 @@ export function ProjectDetailPage() {
   const [lightboxImg, setLightboxImg] = useState<{ src: string; title: string } | null>(null);
 
   return (
-    <main className="min-h-screen pb-20">
+    <main key={project.slug} className="min-h-screen pb-20">
       {/* Top Breadcrumb & Hero Banner */}
       <section className="border-b hairline-border bg-charcoal/45 py-12 lg:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
@@ -300,8 +300,8 @@ export function ProjectDetailPage() {
           </div>
         </RevealBlock>
 
-        {/* Actual Visualizations Gallery */}
-        <RevealBlock className="space-y-5">
+        {/* Actual Visualizations Gallery (rendered immediately without scroll-reveal or lazy delay) */}
+        <section className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-display font-bold text-2xl text-ivory">
               Actual Project Visualizations
@@ -322,7 +322,6 @@ export function ProjectDetailPage() {
                     src={assetUrl(chart.imagePath)}
                     alt={chart.title}
                     className="w-full h-64 object-contain rounded-lg group-hover:scale-[1.01] transition-transform"
-                    loading="lazy"
                   />
                 </div>
                 <div className="p-5 space-y-1.5">
@@ -332,7 +331,7 @@ export function ProjectDetailPage() {
               </button>
             ))}
           </div>
-        </RevealBlock>
+        </section>
 
         {/* Findings & Business Interpretation */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">

@@ -1,4 +1,53 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Production & build outputs
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Environment variables & sensitive files
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*credentials*.json
+*secret*.json
+*service-account*.json
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.cache/
+
+# OS & editor files
 .DS_Store
+**/.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local scratch & temp files
 *.local
+*.tmp
+*.bak
